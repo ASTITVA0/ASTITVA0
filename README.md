@@ -2,7 +2,7 @@
 
 ### Software Developer | Machine Learning | Full-Stack Applications
 
-I build practical, user-focused applications across machine learning and web development. I enjoy turning real-world problems into end-to-end systems, from model training and data pipelines to responsive dashboards and cloud-backed interfaces.
+Computer Engineering undergraduate at TSSM Bhivarabai Sawant College of Engineering & Research (SPPU), Pune. I build practical, user-focused systems across IoT, machine learning, and full-stack development—connecting embedded hardware to mobile apps, cloud databases, and real-time dashboards.
 
 <p align="center">
   <a href="https://github.com/ASTITVA0">
@@ -16,9 +16,24 @@ I build practical, user-focused applications across machine learning and web dev
 
 ## 🚀 Featured Projects
 
+### 🧍 [PostureX](https://github.com/ASTITVA0/postureX)
+
+**Own Repository · ESP32 Wearable Posture Monitoring**
+
+A real-time posture-monitoring system that combines embedded sensors with cloud-backed analytics and a Streamlit dashboard.
+
+- Built an ESP32 and MPU6050-based posture monitoring system
+- Integrated Firebase Realtime Database for live posture data
+- Developed a Streamlit dashboard for posture tracking and dashboard status
+- Worked across embedded systems, cloud integration, Python, and real-time data visualization
+
+`ESP32` `MPU6050` `MicroPython` `Firebase Realtime Database` `Streamlit`
+
+---
+
 ### 🌿 Plant Disease Detection System
 
-**ML & Dashboard Developer · Collaborative Freelance Project**
+**ML & Dashboard Developer · Freelance · Collaborative Project**
 
 An end-to-end plant disease detection system that combines computer vision, live IoT camera input, and a real-time dashboard.
 
@@ -69,6 +84,37 @@ A frontend environmental-intelligence dashboard for marine pollution monitoring 
 **Cloud & Tools**
 
 `Firebase` `Google Colab` `Git` `GitHub` `REST APIs`
+
+**IoT & Embedded**
+
+`ESP32` `Arduino` `Raspberry Pi` `Sensor Interfacing` `MicroPython`
+
+---
+
+## 💼 Experience
+
+**Software Developer Intern – IoT & Robotics** · Incubators Systems Pvt. Ltd. · Pune
+*January 2026 – February 2026*
+
+- Developed the software stack for a wearable posture-correction jacket
+- Built a Flutter app for real-time posture alerts and adjustable back-motor vibration intensity
+- Created a Streamlit dashboard for posture trends and EMG-based sciatica risk
+- Integrated ESP32 sensor data with Firebase Realtime Database
+
+---
+
+## 🎓 Education
+
+**TSSM Bhivarabai Sawant College of Engineering & Research (SPPU)**
+Bachelor of Technology in Computer Engineering · 2023–2027 · CGPA: 7.96/10
+
+---
+
+## 📜 Certifications
+
+- **Anthropic:** AI Fluency – Framework & Foundations, AI Fluency for Students, AI Fluency for Nonprofits, Claude 101
+- **Core2Web:** Java Programming, Flutter Mobile App Development, Python Programming, Generative AI
+- **MS-CIT:** Maharashtra State Certificate in Information Technology
 
 ---
 
